@@ -15,11 +15,13 @@ This file is the source of the rules of this repository, for people and agents.
 ## Rules that always hold
 
 - Conversation in German; everything in the repository in English. An app is in English and German,
-  starts in English, switches under the same address, and every change of text is made in both.
+  starts in English, switches under the same address, and every change of text is made in both. German
+  in Swiss spelling (ss).
+- The maintainer approves the subject matter of script and quiz.
 - Every statement about the subject has a source (section, page or figure); numbers are recomputed,
   if possible in a test. No figures from books or slides.
 - Apps are static, send no data to third parties and load no external fonts or scripts.
-- Apps: TypeScript strict, built with Vite, delivered through Cloudflare; calculations that the
+- New apps: TypeScript strict, built with Vite, delivered through Cloudflare; calculations that the
   `symcrys` package can do come from it (pinned version), and what it lacks becomes an issue there.
 - A new runtime dependency only with the maintainer's consent.
 - Public repository: nothing private. On the maintainer's computer commit with the GitHub noreply
@@ -47,6 +49,8 @@ This file is the source of the rules of this repository, for people and agents.
 - One pull request, one item; what turns up on the way becomes an issue. A pull request that changes
   a rule changes its file too.
 - Never commit to `main`: a short-lived branch, then a pull request.
+- The description of a pull request says what changes and why, what was verified and what not, and,
+  under "Review", tier, last reviewed commit, findings and what was done about each.
 - Merging, releases, tags and publishing only on the maintainer's OK.
 - Releases follow Semantic Versioning, with a `CHANGELOG.md`; the public site changes only with a
   release.

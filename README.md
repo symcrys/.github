@@ -6,7 +6,8 @@ share. This repository is public.
 ## What GitHub takes over, and what it does not
 
 A repository without its own file uses the one of this repository for: issue forms, the pull request
-template and `SECURITY.md`. Everything else is per repository: `AGENTS.md`, `CLAUDE.md`,
+template and `SECURITY.md`. For issue forms this is all or nothing: a single form or `config.yml` in a
+repository's own `.github/ISSUE_TEMPLATE` switches off all default forms. Everything else is per repository: `AGENTS.md`, `CLAUDE.md`,
 `PRODUCT.md`, `DESIGN.md`, `REVIEW.md`, `docs/verification.md`, `LICENSE`, workflows and settings.
 Start them from [`repo-template/`](repo-template).
 
@@ -20,14 +21,15 @@ Start them from [`repo-template/`](repo-template).
 
 ## Setting up a repository
 
-1. Public, with a `LICENSE` (MIT).
+1. Public; a project repository has a `LICENSE` (MIT).
 2. Copy `repo-template/` and fill in the `<…>`.
-3. Settings → Rules → Rulesets → New ruleset → Import a ruleset: `rulesets/app.json` for a repository
-   with CI and CodeQL, `rulesets/docs.json` otherwise. The names of the required checks in `app.json`
-   are the job names of the workflows; adjust them if they differ.
-4. Settings → Advanced Security: private vulnerability reporting, secret scanning with push
+3. Add the workflows (CI; CodeQL for code), so that the required checks can run.
+4. Settings → Rules → Rulesets → New ruleset → Import a ruleset: `rulesets/app.json` for a repository
+   with CI, `rulesets/docs.json` without. Then set the required checks to **every** job of the CI and
+   of CodeQL; `app.json` assumes one CI job `test` and CodeQL for Actions and JavaScript/TypeScript.
+5. Settings → Advanced Security: private vulnerability reporting, secret scanning with push
    protection, Dependabot alerts.
-5. Labels `bug`, `enhancement`, `idea`, `epic`, `content`. A form sets a label only if the repository
+6. Labels `bug`, `enhancement`, `idea`, `epic`, `content`. A form sets a label only if the repository
    has it.
 
 ## Enforced and agreed
