@@ -1,0 +1,14 @@
+name: Subject matter
+description: A statement in an app, script, quiz or help is wrong or unclear
+labels: [content]
+body:
+  - type: textarea
+    attributes:
+      label: Where is it, and what is wrong?
+      description: Page, chapter or question, and the language.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Source
+      description: Book or table with section or page, if known.
