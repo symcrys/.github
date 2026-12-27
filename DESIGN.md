@@ -44,9 +44,14 @@ describes its own in its `DESIGN.md`.
 
 | Typeface | Use |
 |---|---|
-| Source Serif 4, 600 | titles and large symbols |
-| IBM Plex Sans | interface and body text |
+| IBM Plex Sans | titles, interface and body text |
+| Source Serif 4 | mathematical signs, formulas, group symbols and the like, also inside titles and text |
 | IBM Plex Mono | numbers next to sliders |
+
+Serifs mark mathematics: no other text is set in a serif face.
+
+The wordmark "symcrys" is set as in the banner of the symcrys documentation: IBM Plex Sans 700, with
+"sym" in white and "crys" in sky on dark blue.
 
 Fonts are shipped with each app, with their licences; nothing is loaded from elsewhere.
 
