@@ -2,9 +2,8 @@
 
 Everything under `symcrys` is recognisable as one family; each app may have what its subject needs.
 
-Decided: the direction "shared core" (common mark, icons, type and dark blue; strong colours belong
-to the subject), the white accent in the icons, one icon per app, and the icons for plane groups and
-for the Birss app. The other values on this page are the current proposal.
+The colours, type and rules on this page are binding. They do not fix the layout of an app; each app
+describes its own in its `DESIGN.md`.
 
 ## App icons
 

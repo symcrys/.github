@@ -4,7 +4,8 @@
 
 ## For whom
 
-<Who uses it, and with what background.>
+<Who uses it, and with what background. Learning apps: students of an introductory course in
+crystallography, or with a comparable background. Other projects: a wider audience; name it.>
 
 ## What it does
 
