@@ -2,8 +2,29 @@
 
 Everything under `symcrys` is recognisable as one family; each app may have what its subject needs.
 
-The colours, type and rules on this page are binding. They do not fix the layout of an app; each app
-describes its own in its `DESIGN.md`.
+The colours, type and rules on this page are binding. They do not fix the layout of an app in detail;
+each app describes its own in its `DESIGN.md`.
+
+## Layout
+
+| Kind | Such as | Layout |
+|---|---|---|
+| Learning apps | Plane groups, Stereographic projection | uniform: layout and basic structure are alike, as far as the subjects allow |
+| Scientific tools | Birss app | made for the task of each app; may differ clearly from the learning apps and from each other |
+
+The pattern for the learning apps is at present the Plane groups app, whose design is the basis of
+`@symcrys/app-kit`.
+
+## In every app
+
+- The colours and typefaces of this page, and one style of controls. `@symcrys/app-kit` holds shared
+  styles and fonts; where its values differ from this page, this page holds.
+- A link back to the portal: the sign of symcrys at the right end of the header, away from the icon of
+  the app. It opens symcrys.org in the language of the page and is hidden while the device says it is
+  offline. On the smallest phones the header of the app view may leave it out.
+- A switch between English and German, and one between light and dark.
+- Help inside the app.
+- A layout for laptop and iPad. A phone gets at least the basic functions, as far as possible.
 
 ## App icons
 
@@ -49,6 +70,9 @@ describes its own in its `DESIGN.md`.
 | IBM Plex Mono | numbers next to sliders |
 
 Serifs mark mathematics: no other text is set in a serif face.
+
+Scientific tools set formulas, group symbols included, with LaTeX (KaTeX). What is set this way keeps
+the fonts of KaTeX instead of Source Serif 4.
 
 The wordmark "symcrys" is set as in the banner of the symcrys documentation: IBM Plex Sans 700, with
 "sym" in white and "crys" in sky on dark blue.
