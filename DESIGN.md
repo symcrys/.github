@@ -12,6 +12,9 @@ each app describes its own in its `DESIGN.md`.
 | Learning apps | Plane groups, Stereographic projection | uniform: layout and basic structure are alike, as far as the subjects allow |
 | Scientific tools | Birss app | made for the task of each app; may differ clearly from the learning apps and from each other |
 
+The pattern for the learning apps is at present the Plane groups app, whose design is the basis of
+`@symcrys/app-kit`.
+
 ## In every app
 
 - The colours and typefaces of this page, and one style of controls. `@symcrys/app-kit` holds shared
