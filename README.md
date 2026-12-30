@@ -14,6 +14,7 @@ Start them from [`repo-template/`](repo-template).
 | Path | What |
 |---|---|
 | `.github/` | default issue forms and pull request template |
+| `profile/README.md` | the text on the front page of the organisation on GitHub |
 | `SECURITY.md` | default security policy |
 | `DESIGN.md`, `design/` | the design language of the family and the app icons |
 | `repo-template/` | files to start a repository with; fill in the `<…>` |
