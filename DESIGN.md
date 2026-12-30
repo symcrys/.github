@@ -14,14 +14,14 @@ each app describes its own in its `DESIGN.md`.
 
 ## In every app
 
-- The colours and typefaces of this page, and one style of controls; the shared styles are in
-  `@symcrys/app-kit`.
+- The colours and typefaces of this page, and one style of controls. `@symcrys/app-kit` holds shared
+  styles and fonts; where its values differ from this page, this page holds.
 - A link back to the portal: the sign of symcrys at the right end of the header, away from the icon of
   the app. It opens symcrys.org in the language of the page and is hidden while the device says it is
-  offline.
+  offline. On the smallest phones the header of the app view may leave it out.
 - A switch between English and German, and one between light and dark.
-- A help.
-- A layout for laptop and iPad. On a phone at least the basic functions work, where possible.
+- Help inside the app.
+- A layout for laptop and iPad. A phone gets at least the basic functions, as far as possible.
 
 ## App icons
 
@@ -68,7 +68,8 @@ each app describes its own in its `DESIGN.md`.
 
 Serifs mark mathematics: no other text is set in a serif face.
 
-Scientific tools set formulas with LaTeX (KaTeX). Such formulas keep the fonts of KaTeX.
+Scientific tools set formulas, group symbols included, with LaTeX (KaTeX). What is set this way keeps
+the fonts of KaTeX instead of Source Serif 4.
 
 The wordmark "symcrys" is set as in the banner of the symcrys documentation: IBM Plex Sans 700, with
 "sym" in white and "crys" in sky on dark blue.
