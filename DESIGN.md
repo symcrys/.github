@@ -34,6 +34,7 @@ The pattern for the learning apps is at present the Plane groups app, whose desi
 | `design/icons/stereographic-projection.svg` | Stereographic projection | stereogram with a twofold axis |
 | `design/icons/plane-groups.svg` | Plane groups | lattice with flags, continuing past the edge |
 | `design/icons/birss.svg` | Birss app | polar diagram with four lobes |
+| `design/icons/birss-tables.svg` | Birss Tables | dot diagram of a tensor, two components joined |
 
 - Shared: a dark blue tile (corner radius 108 of 480), drawing in blue and sky, one white accent.
 - The motif shows what the app does.
