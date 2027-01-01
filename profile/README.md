@@ -27,6 +27,11 @@ A <a href="https://github.com/symcrys/stereographic-projection">new version</a> 
 <td><b><a href="https://manganite.github.io/birss-app/">The Birss App</a></b><br>
 Symmetry-allowed susceptibility tensor components and second-harmonic generation for the 32 crystallographic and 122 magnetic point groups. <a href="https://github.com/manganite/birss-app">Source</a></td>
 </tr>
+<tr>
+<td width="88"><img src="https://raw.githubusercontent.com/symcrys/.github/main/design/icons/birss-tables.svg" width="56" alt=""></td>
+<td><b><a href="https://symcrys.org/birss-tables/">Birss Tables</a></b><br>
+Which components of a material tensor the symmetry of a crystal allows: tables for the crystallographic and magnetic point groups with dot diagrams, after R. R. Birss. English and German. <a href="https://github.com/symcrys/birss-tables">Source</a></td>
+</tr>
 </table>
 
 ## Library
