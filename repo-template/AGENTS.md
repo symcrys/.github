@@ -20,6 +20,9 @@ This file is the source of the rules of this repository, for people and agents.
 - The maintainer approves the subject matter of script and quiz.
 - Every statement about the subject has a source (section, page or figure); numbers are recomputed,
   if possible in a test. No figures from books or slides.
+- A source is given only for what the cited place says. It is read on the page itself (the image of a
+  scan or PDF), never from OCR or extracted text alone. Own examples, explanations and derivations are
+  marked as such and get no page reference of a source.
 - Apps are static, send no data to third parties and load no external fonts or scripts.
 - New apps: TypeScript strict, built with Vite, delivered through Cloudflare.
 - Calculations that the `symcrys` package can do come from it (pinned version); what it lacks becomes
