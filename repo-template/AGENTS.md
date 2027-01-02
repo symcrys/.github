@@ -24,6 +24,10 @@ This file is the source of the rules of this repository, for people and agents.
   PDF on the image of the page, never from OCR or extracted text alone. An own example, explanation or
   derivation is marked as such where its source would stand; a source is named with it only for what it
   takes from there.
+- In the text an app shows, literature is a pointer for further reading, not a source: “Read more”
+  (“Zum Nachlesen”) at a question, “Further reading” (“Weiterführende Literatur”) in notes. It is
+  called “Source” (“Quelle”) only where something is taken over from it, such as a value or a
+  quotation.
 - Apps are static, send no data to third parties and load no external fonts or scripts.
 - New apps: TypeScript strict, built with Vite, delivered through Cloudflare.
 - Calculations that the `symcrys` package can do come from it (pinned version); what it lacks becomes
